@@ -1,0 +1,5 @@
+# Local dependencies, build output, and temporary files.
+/.lake/
+/.build/
+/.work/
+__pycache__/
